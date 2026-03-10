@@ -15,3 +15,8 @@ fn get_it(name : &mut String)-> String{
     return name.clone() ;
 }
 _______________________
+fn main(){
+    let value : &str = "name" ;
+    let byte : &[u8] = value.as_bytes() ; //bytes are always &[u8] 
+    println!("Byte is :{:?}" , byte) ;
+} 
