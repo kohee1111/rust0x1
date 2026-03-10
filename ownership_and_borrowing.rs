@@ -4,3 +4,14 @@ fn main(){
     let _s2 = s1.clone();
     println!("S1 is no longer valid right now :{:?}" , s1) ;
 }
+________________________________________
+fn main(){
+    let mut name : String = String::from("NOOB") ;
+    let full_name : String = get_it(&mut name) ;
+    println!("Full name is :{:?}" , full_name) ;
+}
+fn get_it(name : &mut String)-> String{
+    name.push_str(" Why") ;
+    return name.clone() ;
+}
+_______________________
