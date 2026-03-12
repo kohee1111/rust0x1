@@ -32,3 +32,18 @@ fn get_first_word(name: &String) -> &str {
 }
 
 ______________________________________________________________________________________________
+//not the same code at all ;
+fn main(){
+    let name : String = String::from("Hello world") ;
+    let first_word : &String = &get_first_word(&name) ;
+    println!("First word is {:?}" , first_word) ; 
+}
+fn get_first_word(word : &String)-> String{
+    let byte : &[u8] = word.as_bytes() ;
+    for(i , &item) in byte.iter().enumerate(){
+        if item == b' '{
+            return word[..i].to_string() ;
+        }
+    }
+    return word[..].to_string() ;
+}
